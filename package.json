@@ -1,0 +1,23 @@
+{
+  "name": "tinker-test-site",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "check": "astro check",
+    "build": "astro build",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@playwright/test": "1.66.1",
+    "typescript": "^6.0.3"
+  }
+}

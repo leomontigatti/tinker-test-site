@@ -1,0 +1,11 @@
+---
+import Page from "../layouts/Page.astro";
+import { site } from "../site";
+const pesos = new Intl.NumberFormat("es-AR", { style: "currency", currency: "ARS", maximumFractionDigits: 0 });
+---
+<Page title="Productos" description="Nuestros panes, facturas y tortas.">
+  <h1>Productos</h1>
+  <table>
+    {site.products.map((row) => <tr><td>{row.name}</td><td>{pesos.format(row.price)}</td></tr>)}
+  </table>
+</Page>

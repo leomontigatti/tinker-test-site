@@ -1,0 +1,11 @@
+---
+import Page from "../layouts/Page.astro";
+import { site } from "../site";
+---
+<Page title="Inicio" description="Pan recién horneado todos los días.">
+  <h1>Pan recién horneado todos los días</h1>
+  <h2>Horarios</h2>
+  <table>
+    {site.hours.map((row) => <tr><td>{row.days}</td><td>{row.open} a {row.close}</td></tr>)}
+  </table>
+</Page>
