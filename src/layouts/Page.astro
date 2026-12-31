@@ -21,11 +21,18 @@ const { title, description } = Astro.props;
     <main><slot /></main>
     <footer>{site.address}</footer>
     <script>
-      const button = document.querySelector("header button")!;
-      button.addEventListener("click", () => {
-        const open = button.getAttribute("aria-expanded") === "true";
-        button.setAttribute("aria-expanded", String(!open));
-        document.querySelector<HTMLElement>("#menu")!.hidden = open;
+      const button = document.querySelector<HTMLElement>("header button")!;
+      const menu = document.querySelector<HTMLElement>("#menu")!;
+      const setOpen = (open: boolean) => {
+        button.setAttribute("aria-expanded", String(open));
+        menu.hidden = !open;
+      };
+      button.addEventListener("click", () => setOpen(button.getAttribute("aria-expanded") !== "true"));
+      document.addEventListener("keydown", (event) => {
+        if (event.key !== "Escape" || menu.hidden) return;
+        // Hiding a focused link would drop the keyboard's place on the page.
+        if (menu.contains(document.activeElement)) button.focus();
+        setOpen(false);
       });
     </script>
     <style is:global>
