@@ -8,7 +8,7 @@ export const site = {
   ],
   products: [
     { name: "Pan de campo", price: 2500 },
-    { name: "Medialunas (docena)", price: 4800 },
+    { name: "Medialunas (docena)", price: 5200 },
     { name: "Torta de ricota", price: 9200 },
   ],
 };
