@@ -7,7 +7,7 @@ export const site = {
     { days: "Sábados", open: "09:00", close: "13:00" },
   ],
   products: [
-    { name: "Pan de campo", price: 2500 },
+    { name: "Pan de campo", price: 2800 },
     { name: "Medialunas (docena)", price: 4800 },
     { name: "Torta de ricota", price: 9200 },
   ],
