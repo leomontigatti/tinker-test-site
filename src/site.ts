@@ -4,7 +4,7 @@ export const site = {
   address: "Calle Falsa 123, Ciudad Imaginaria",
   hours: [
     { days: "Lunes a viernes", open: "08:00", close: "19:00" },
-    { days: "Sábados", open: "09:00", close: "13:00" },
+    { days: "Sábados", open: "09:00", close: "14:00" },
   ],
   products: [
     { name: "Pan de campo", price: 2500 },
